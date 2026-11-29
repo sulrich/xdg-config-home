@@ -2,8 +2,8 @@ window_hours: 24
 vault_subpath: "{year}/repo-activity-{date}.md"
 model: claude-sonnet-4-6
 repos:
-  - facebook/fboss
-  - facebook/BGP
-  - facebook/DNE-TaaC
-  - facebook/openr
+  - meta/fboss
+  - meta/BGP
+  - meta/DNE-TaaC
+  - meta/openr
   - sulrich/docker-tacplus
