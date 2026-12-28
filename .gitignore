@@ -6,10 +6,12 @@ coc/
 configstore/
 darktable/
 gcloud/
+ggshield/
 gh/
 gnmic/
 gws/
 htop/
+homebrew/*
 iterm2/
 meta-jira-export/
 mole/
@@ -19,12 +21,9 @@ op
 playola/*.json
 playola/*.p8
 playola/credentials.toml
-powerline/
-raycast/
 router-creds.yml*
 swiftpm/
 ticker/
-tuna/config.toml
+tuna/config.toml*
 uv/*.json
 wireshark/
-yapf/
