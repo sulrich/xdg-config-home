@@ -11,6 +11,7 @@ gnmic/
 gws/
 htop/
 iterm2/
+meta-jira-export/
 mole/
 nexthop/
 nvim
@@ -23,6 +24,7 @@ raycast/
 router-creds.yml*
 swiftpm/
 ticker/
+tuna/config.toml
 uv/*.json
 wireshark/
 yapf/
