@@ -105,21 +105,6 @@ key = 'o'
                 type = 'savedCommand'
 
         [[comboMode.bindings.destination.bindings]]
-        iconPath = '/Users/sulrich/Applications/Chrome Apps.localized/discord.app'
-        key = 'd'
-        label = 'discord'
-
-            [comboMode.bindings.destination.bindings.destination]
-            type = 'command'
-
-                [comboMode.bindings.destination.bindings.destination.command]
-                actionIdentifier = 'tuna.common-actions/open'
-                behavior = 'run'
-                presentation = 'automatic'
-                subjectIdentifiers = [ 'path:/Users/sulrich/Applications/Chrome Apps.localized/discord.app' ]
-                type = 'savedCommand'
-
-        [[comboMode.bindings.destination.bindings]]
         iconPath = '/Applications/Things3.app'
         key = 't'
         label = 'things'
@@ -137,7 +122,7 @@ key = 'o'
         [[comboMode.bindings.destination.bindings]]
         iconPath = '/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app'
         key = 'b'
-        label = 'botwerks'
+        label = 'browser'
 
             [comboMode.bindings.destination.bindings.destination]
             type = 'command'
@@ -162,6 +147,21 @@ key = 'o'
                 behavior = 'run'
                 presentation = 'automatic'
                 subjectIdentifiers = [ 'path:/Applications/Obsidian.app' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        iconPath = '/Applications/Rex.app'
+        key = 'r'
+        label = 'rex'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/open'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.applications//Applications/Rex.app' ]
                 type = 'savedCommand'
 
         [[comboMode.bindings.destination.bindings]]
